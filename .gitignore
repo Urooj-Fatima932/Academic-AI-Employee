@@ -1,0 +1,27 @@
+# Credentials and secrets — NEVER commit these
+vu_ai_employee/.env
+vu_ai_employee/Credentials.json
+vu_ai_employee/credentials.json
+vu_ai_employee/token.json
+vu_ai_employee/playwright-state/
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+vu_ai_employee/.venv/
+
+# Debug output
+vu_ai_employee/debug_output/
+
+# Obsidian internals
+AI_Employee_vault/.obsidian/
+
+# OS files
+Thumbs.db
+.DS_Store

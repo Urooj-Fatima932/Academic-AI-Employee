@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\Users\\\\Saqlain\\\\OneDrive\\\\Desktop\\\\AI employee practice\\\\AI_Employee_vault\")",
+      "Bash(uv run:*)",
+      "Bash(del \"C:\\\\Users\\\\Saqlain\\\\OneDrive\\\\Desktop\\\\AI employee practice\\\\vu_ai_employee\\\\token.json\")",
+      "Bash(.venv/Scripts/python:*)"
+    ]
+  }
+}
